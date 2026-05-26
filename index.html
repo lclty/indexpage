@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="page-title">洛辰的个人主页</title>
+    <link rel="stylesheet" href="fontsawesome.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/x-icon" href="icon.ico">
+</head>
+<body>
+
+    <!-- 右上角控制按钮（主题 + 语言） -->
+    <div class="top-right-controls">
+        <button class="icon-btn theme-toggle" id="themeToggle" aria-label="切换日间/夜间模式" title="切换日间/夜间模式">
+            <i class="fa-solid fa-sun" id="themeIconSun"></i>
+            <i class="fa-solid fa-moon" id="themeIconMoon"></i>
+        </button>
+        <button class="icon-btn lang-toggle" id="langToggle" aria-label="切换语言" title="切换语言">English</button>
+    </div>
+
+    <div class="main-container">
+        <aside class="sidebar">
+            <div class="avatar-wrapper">
+                <img src="myself.png" alt="头像" class="avatar" width="200" height="200">
+            </div>
+            <h1 class="profile-name" data-i18n="profile-name">洛辰</h1>
+            <p class="profile-bio" data-i18n="profile-bio">在校大学生，锦依卫一枚，计算机科学爱好者，也是 VOCALOID Fans、游戏玩家和 Coser</p>
+
+            <div class="profile-meta">
+                <span class="meta-item" id="timezoneDisplay">
+                    <i class="fa-regular fa-clock"></i>
+                    <span id="timezoneText">加载中...</span>
+                </span>
+                <span class="meta-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span data-i18n="location-text">上海，中国</span>
+                </span>
+            </div>
+
+            <div class="social-links">
+                <a href="https://space.bilibili.com/599302713" class="social-link" title="Bilibili" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-bilibili"></i> <span data-i18n="bilibili-text">Bilibili</span></a>
+                <a href="https://github.com/lclty" class="social-link" title="GitHub" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> <span data-i18n="github-text">GitHub</span></a>
+                <a href="https://www.zhihu.com/people/lclty712" class="social-link" title="知乎" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-zhihu"></i> <span data-i18n="zhihu-text">知乎</span></a>
+                <a href="https://music.163.com/#/artist?id=51371127" class="social-link" title="网易云音乐" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-headphones"></i> <span data-i18n="netease-music-text">网易云音乐</span></a>
+                <a href="mailto:site@lclty.cn" class="social-link" title="邮箱"><i class="fa-solid fa-envelope"></i> <span data-i18n="email-text">邮箱</span></a>
+                <a href="https://blog.lclty.cn" class="social-link" title="博客" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-pen-to-square"></i> <span data-i18n="blog-text">博客</span></a>
+                <a href="https://steamcommunity.com/id/lclty712" class="social-link" title="Steam" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-steam"></i> <span data-i18n="steam-text">Steam</span></a>
+                <a href="https://t.me/@Tianyi_Luo" class="social-link" title="Telegram" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-telegram"></i> <span data-i18n="telegram-text">Telegram</span></a>
+                <a href="https://x.com/lclty712" class="social-link" title="X (Twitter)" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-x-twitter"></i> <span data-i18n="x-text">X</span></a>
+                <a href="https://www.youtube.com/@luotianyi0712" class="social-link" title="YouTube" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube"></i> <span data-i18n="youtube-text">YouTube</span></a>
+                <a href="https://zh.wikipedia.org/wiki/User:就想要洛辰" class="social-link" title="Wikipedia" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-wikipedia-w"></i> <span data-i18n="wikipedia-text">Wikipedia</span></a>
+            </div>
+        </aside>
+
+        <main class="content">
+            <section class="card" id="about">
+                <h2 class="card-title"><i class="fa-solid fa-user-astronaut"></i> <span data-i18n="about-title">关于我</span></h2>
+                <div class="card-body">
+                    <p data-i18n="about-text">上海某不知名高等学府在读，B站重度依赖，整天听洛天依，闲的没事的时候会跑各种线下活动、出 Cos ，平常也玩点游戏，Steam 链接挂简介栏了，乐器多年没碰了，偶尔也会打开 DAW 自娱自乐一下</p>
+                    <p style="margin-top: 16px;" data-i18n="contact-text"><i class="fa-solid fa-paper-plane"></i> 联系我：如果你有 Bilibili 账号，可以去我 B 站主页私信；你也可以给我发邮件，只不过回复的效率会比较低</p>
+                </div>
+            </section>
+
+            <section class="card" id="pcdiy">
+                <h2 class="card-title"><i class="fa-solid fa-microchip"></i> <span data-i18n="spec-title">配置</span></h2>
+                <div class="card-body">
+                    <div class="spec-tables-grid">
+                        <div class="spec-table-wrapper">
+                            <h3>💻 <span data-i18n="desktop-device">台式设备</span></h3>
+                            <table class="spec-table"><tbody>
+                                <tr><td><i class="fa-solid fa-microchip"></i> <span data-i18n="cpu">CPU</span></td><td>Intel&reg; Core™ i5-14490F</td></tr>
+                                <tr><td><i class="fa-solid fa-gamepad"></i> <span data-i18n="gpu">GPU</span></td><td>Nvidia GeForce RTX 5060 Ti (8GB)</td></tr>
+                                <tr><td><i class="fa-solid fa-server"></i> <span data-i18n="motherboard">主板</span></td><td>Colorful CVN B760I-A FROZEN WIFI V20</td></tr>
+                                <tr><td><i class="fa-solid fa-memory"></i> <span data-i18n="memory">内存</span></td><td>32GB Gloway DDR4 3200MHz (16GB x 2)</td></tr>
+                                <tr><td><i class="fa-solid fa-hard-drive"></i> <span data-i18n="storage">存储</span></td><td>1TB Nvme SSD<br>2TB Nvme SSD<br>1TB SATA SSD</td></tr>
+                            </tbody></table>
+                        </div>
+                        <div class="spec-table-wrapper">
+                            <h3>🖥️ <span data-i18n="portable-device">便携设备</span></h3>
+                            <table class="spec-table"><tbody>
+                                <tr><td><i class="fa-solid fa-microchip"></i> <span data-i18n="cpu">CPU</span></td><td>Apple A18 Pro</td></tr>
+                                <tr><td><i class="fa-solid fa-gamepad"></i> <span data-i18n="gpu">GPU</span></td><td>Apple A18 Pro</td></tr>
+                                <tr><td><i class="fa-solid fa-server"></i> <span data-i18n="model">型号</span></td><td>MacBook Neo</td></tr>
+                                <tr><td><i class="fa-solid fa-memory"></i> <span data-i18n="memory">内存</span></td><td>8GB Hynix LPDDR5</td></tr>
+                                <tr><td><i class="fa-solid fa-hard-drive"></i> <span data-i18n="storage">存储</span></td><td>512GB Apple SSD</td></tr>
+                            </tbody></table>
+                        </div>
+                        <div class="spec-table-wrapper">
+                            <h3>🗄️ <span data-i18n="nas-device">NAS</span></h3>
+                            <table class="spec-table"><tbody>
+                                <tr><td><i class="fa-solid fa-microchip"></i> <span data-i18n="cpu">CPU</span></td><td>Intel&reg; Celeron&reg; G3930</td></tr>
+                                <tr><td><i class="fa-solid fa-gamepad"></i> <span data-i18n="gpu">GPU</span></td><td>Intel&reg; HD Graphics 610</td></tr>
+                                <tr><td><i class="fa-solid fa-server"></i> <span data-i18n="motherboard">主板</span></td><td>ASUS H110T</td></tr>
+                                <tr><td><i class="fa-solid fa-memory"></i> <span data-i18n="memory">内存</span></td><td>16GB Micron DDR4 3200MHz (8GB x 2)</td></tr>
+                                <tr><td><i class="fa-solid fa-hard-drive"></i> <span data-i18n="storage">存储</span></td><td>128GB Nvme SSD<br>128GB Nvme SSD</td></tr>
+                            </tbody></table>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="card" id="projects">
+                <h2 class="card-title"><i class="fa-solid fa-diagram-project"></i> <span data-i18n="projects-title">搞过的项目</span></h2>
+                <div class="card-body">
+                    <div class="project-buttons" id="projectButtons"></div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <footer class="site-footer">
+        <div class="footer-line">
+            <span>&copy; 2022–<span id="currentYear"></span> <span data-i18n="footer-name">洛辰</span></span>
+            <span class="footer-sep" aria-hidden="true">|</span>
+            <a href="https://github.com/lclty/indexpage" target="_blank" rel="noopener noreferrer" data-i18n="footer-source" title="查看本页源码">查看源码</a>
+        </div>
+        <div class="footer-line">
+            <span data-i18n="footer-icp">
+                    <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">津ICP备2025030800号</a>
+            </span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
