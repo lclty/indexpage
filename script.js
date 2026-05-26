@@ -157,17 +157,12 @@
         const dict = translations[lang] || {};
 
         // 更新所有 data-i18n 元素（跳过语言按钮，后面单独处理）
-        // 对于包含链接的元素，仅更新链接文本以保留锚点和 href
         document.querySelectorAll('[data-i18n]').forEach(el => {
             if (el === langToggle) return;
             const key = el.getAttribute('data-i18n');
             if (key && dict[key]) {
-                const link = el.querySelector('a');
-                if (link) {
-                    link.textContent = dict[key];
-                } else {
-                    el.textContent = dict[key];
-                }
+                if (el.children.length === 0) el.textContent = dict[key];
+                else el.textContent = dict[key];
             }
         });
 
